@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>foodsite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    img {
+        height: 200px;
+        width: 200px;
+        border-radius: 10px;
+
+    }
+
+    ul {
+
+        display: flex;
+        justify-content: right;
+        gap: 10px;
+        flex-wrap: wrap;
+
+    }
+
+    li {
+        color: white;
+        list-style: none;
+        margin-bottom: 10px;
+        font-size: large;
+        padding: 20px;
+        text-decoration-thickness: 20px;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(6, 6, 6);
+    }
+
+    .sub {
+        background-color: blanchedalmond;
+        height: 100px;
+        padding-bottom: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        display: flex;
+        gap: 50px;
+        justify-content: space-around;
+        border-radius: 20px;
+        margin: 20px;
+        flex-wrap: wrap;
+
+    }
+
+    .home {
+        background-image: url(https://png.pngtree.com/background/20250102/original/pngtree-advertising-restaurant-menu-with-fast-food-images-through-online-banners-social-picture-image_15837895.jpg );
+        height: 700px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        opacity: .9;
+        border-radius: 10px;
+    }
+
+    .ab {
+        box-shadow: 3px 4px 10px black;
+        border-radius: 20px;
+        text-align: center;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+        gap: 40px;
+    }
+
+    .ab:hover {
+        transition: 1s;
+        transform: scale(1.1, 1.1);
+    }
+
+    button {
+        background: linear-gradient(to right, orange, red);
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 7px;
+    }
+
+    h1 {
+        padding: 10px;
+        text-align: left;
+    }
+
+    .text {
+        color: white;
+        text-align: left;
+        padding: 10px;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 50px;
+        margin-bottom: 20px;
+    }
+    .highlight-text {
+    color: white;
+    text-align: center;
+    padding: 250px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 45px;
+    /* text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); */
+    font-weight: bold;
+    /* flex-wrap: wrap; */
+}
+
+.highlight {
+    color: orange;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 0 10px;
+    border-radius: 5px;
+}
+.highlight-orange {
+    color: orange;
+    font-weight: bold;
+    font-size: 50px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.highlight-white {
+    color: white;
+    font-weight: bold;
+    font-size: 50px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+</style>
+
+<body>
+    <div class="main">
+        <div class="sub" >
+            <h1 class="text" title="Food Network">
+    <span class="highlight-orange">Food</span> <span class="highlight-white">Network</span>
+</h1>
+
+            <nav >
+                <ul>
+                    <li><a href="" title="HOME"><i class="fa-solid fa-house"></i>Home</a></li>
+                    <li><a href=""title="About Me"><i class="fa-solid fa-circle-info"></i>About Me</a></li>
+                    <li><a href=""title="Foods"><i class="fa-solid fa-bowl-food"></i>Foods</a></li>
+                    <li><a href=""title="Recipes"><i class="fa-solid fa-utensils"></i>Recipes</a></li>
+                    <li><a href=""title="Profile"><i class="fa-regular fa-circle-user"></i>Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="home">
+            <h1 class="highlight-text">
+  ALWAYS <span class="highlight">ORDER</span> FROM US <br> AND <br> GET <span class="highlight">DISCOUNTS</span>
+</h1>
+        </div>
+        <div>
+            <H2
+                style="text-align: center; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ; padding: 20px;">
+                POPULARS FOODS</H2>
+        </div>
+        <div class="card">
+
+            <div class="box1 ab">
+                <img src="https://c.pxhere.com/photos/71/8e/pizza_stone_oven_pizza_stone_oven_salami_cheese-1411428.jpg!d"
+                    alt="">
+                <h2>Pizza</h2>
+                <h5>$5</h5>
+                <button>Order now</button>
+
+            </div>
+            <div class="box2 ab">
+
+                <img src="https://c.pxhere.com/photos/ef/f3/beef_bread_buns_burger_cheese_cheeseburger_close_up_delicious-1556813.jpg!d"
+                    alt="">
+                <h2>Burger</h2>
+                <h5>$6</h5>
+                <button>Order now</button>
+
+            </div>
+            <div class="box3 ab">
+                <img src="https://c.pxhere.com/photos/ca/6a/dumplings_hong_kong_crystal_jade_chinese_food-778886.jpg!d"
+                    alt="">
+                <h2>Momo</h2>
+                <h5>$4</h5>
+                <button>Order now</button>
+
+            </div>
+            <div class="box4 ab">
+                <img src="https://c.pxhere.com/photos/77/59/sausage_food_roasted-1084035.jpg!d" alt="">
+                <h2>Hotdog</h2>
+                <h5>$8</h5>
+                <button>Order now</button>
+
+            </div>
+            <div class="box5 ab">
+                <img src="https://tse1.explicit.bing.net/th/id/OIP.ouhZvEUXI3eRR55O-M4f-AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="">
+                <h2>Dominos</h2>
+                <h5>$9</h5>
+                <button>Order now</button>
+
+            </div>
+            <div class="box6 ab">
+                <img src="https://c.pxhere.com/images/3d/1e/661c14b96bc893d29f380de08f97-1657802.jpg!d" alt="">
+                <h2> Chicken Pizza</h2>
+                <h5>$5</h5>
+                <button>Order now</button>
+
+            </div>
+            <div class="box7 ab">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.Qwxo-poZCz12k2ck5ZE3xgHaF1?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="">
+                <h2>Zinger Burger</h2>
+                <h5>$12</h5>
+                <button>Order now</button>
+            </div>
+            <div class="box8 ab">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.wBu0Xsb774mtzvjhq1C3DgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="">
+                <h2>biriyani</h2>
+                <h5>$8</h5>
+                <button>Order now</button>
+            </div>
+            <div class="box9 ab">
+                <img src="https://i.pinimg.com/736x/32/8a/7b/328a7b58979cb28200c388aae86f87f6.jpg"
+                    alt="">
+                <h2>Pastry</h2>
+                <h5>$10</h5>
+                <button>Order now</button>
+            </div><div class="box10 ab">
+                <img src="https://static.vecteezy.com/system/resources/previews/022/454/670/large_2x/mix-fruit-juice-in-a-glass-with-fresh-fruits-generative-ai-free-photo.jpg"
+                    alt="">
+                <h2>Juices</h2>
+                <h5>$5</h5>
+                <button>Order now</button>
+            </div>
+        </div>
+       <div style="text-align: center; padding: 20px; background: blanchedalmond;">
+    <p>&copy; 2025 Food Network.</p>
+       </div> 
+    </div>
+</body>
+
+</html>

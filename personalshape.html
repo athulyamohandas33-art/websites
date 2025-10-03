@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Shape</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fc;
+    }
+
+    .sub1 {
+      background-color: white;
+      height: 70px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 30px;
+      position: fixed;
+      top: 0;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .sub1 h1 {
+      color: #0b0ba1;
+    }
+
+    ul {
+      display: flex;
+      list-style: none;
+    }
+
+    li {
+      margin: 0 15px;
+      font-size: 16px;
+      color: #444;
+    }
+
+    .sub2 {
+      background-image: url(bg.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      height: 700px;
+      width: 100%;
+      margin-top: 70px;
+      text-align: center;
+      color: white;
+      padding: 100px 20px;
+    }
+
+    .sub2 h4 {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .sub2 h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .sub2 h5 {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      height: 50px;
+      width: 180px;
+      border-radius: 50px;
+      border: 2px solid white;
+      background-color: rgba(255, 255, 255, 0.2);
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: white;
+      color: #333;
+    }
+
+    .sub3 {
+      background-color: #eef0f7;
+      padding: 100px 40px;
+    }
+
+    .sub3 h1 {
+      text-align: center;
+      font-size: 40px;
+      color: purple;
+      margin-bottom: 40px;
+    }
+
+    .c1 {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      align-items: flex-start;
+    }
+
+    .c1 img {
+      border-radius: 20px;
+      width: 400px;
+      height: 500px;
+    }
+
+    .content {
+      max-width: 600px;
+    }
+
+    .content h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .content p {
+      font-size: 16px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .content .btn1 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .content .btn1 button {
+      background-color: white;
+      color: #6366f1;
+      border: 1px solid #6366f1;
+      border-radius: 20px;
+      padding: 10px 15px;
+      transition: 0.3s ease;
+    }
+
+    .content .btn1 button:hover {
+      background-color: #6366f1;
+      color: white;
+    }
+
+    .sub4 {
+      padding: 80px 40px;
+    }
+
+    .sub4 h1 {
+      text-align: center;
+      font-size: 40px;
+      color: purple;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .a {
+        height: 450px;
+      width: 300px;
+      background-color: #fff;
+      border: 2px solid #ddd;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .a:hover {
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transform: scale(1.03);
+      
+    }
+
+    .a img {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .a h4 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .a p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .a button {
+      background-color: white;
+      color: #6366f1;
+      border: 1px solid #c5c5ca;
+      border-radius: 20px;
+      padding: 6px 12px;
+      font-size: 12px;
+      margin: 5px 5px 0 0;
+      transition: 0.3s ease;
+    }
+
+    .a button:hover {
+      background-color: #6366f1;
+      color: white;
+    }
+   
+  </style>
+</head>
+
+<body>
+  <div class="main">
+    
+    <div class="sub1">
+      <h1>Personal Shape</h1>
+      <nav>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Portfolio</li>
+          <li>Contact</li>
+        </ul>
+      </nav>
+    </div>
+
+    
+    <div class="sub2">
+      <h4>Creative Designer</h4>
+      <h1>Transforming Ideas<br>Into Beautiful<br>Experiences</h1>
+      <h5>I craft digital experiences that captivate, engage, and <br>inspire through thoughtful design and
+        innovative solutions</h5>
+      <button class="btn">Explore my work</button>
+    </div>
+
+    
+    <div class="sub3">
+      <h1>About Me</h1>
+      <div class="c1">
+        <img
+          src="https://img.freepik.com/premium-photo/happy-asian-girl-student-using-laptop-computer-university-library_868783-17037.jpg">
+        <div class="content">
+          <h2>Passionate about creating meaningful digital experiences</h2>
+          <p>With over 5 years of experience in digital design, I specialize in creating user-centered solutions that bridge the gap between functionality and aesthetics.</p>
+          <p>Every project is an opportunity to solve problems and create connections that matter.</p>
+          <p>When I'm not designing, you'll find me exploring new technologies, sketching ideas, or seeking inspiration in nature and architecture.</p>
+          <div class="btn1">
+            <button>UI/UX Design</button>
+            <button>Web Development</button>
+            <button>Brand Identity</button>
+            <button>Motion Graphics</button>
+            <button>Prototyping</button>
+            <button>Design Systems</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="sub4">
+      <h1>Featured Work</h1>
+      <div class="card">
+        <div class="a">
+          <img src="https://img.freepik.com/premium-photo/attractive-young-girl-using-laptop-computer_755164-21264.jpg">
+          <h4>E-commerce Platform</h4>
+          <p>A modern, responsive e-commerce solution with focus on user experience and conversion optimization. Built with scalability and performance in mind.</p>
+          <button>React</button><button>Node.js</button><button>MongoDB</button><button>Stripe</button>
+        </div>
+
+        <div class="a">
+          <img src="https://media.cnn.com/api/v1/images/stellar/prod/surface-laptop-5-review-cnnu-1.jpg?c=16x9&q=h_720,w_1280,c_fill">
+          <h4>Brand Identity System</h4>
+          <p>A modern, responsive e-commerce solution with focus on user experience and conversion optimization. Built with scalability and performance in mind.</p>
+          <button>Illustrator</button><button>Photoshop</button><button>Figma</button><button>After Effects</button>
+        </div>
+
+        <div class="a">
+          <img src="https://images.pexels.com/photos/1595390/pexels-photo-1595390.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2">
+          <h4>Mobile App Design</h4>
+          <p>Intuitive mobile app interface for a fitness tracking application with focus on accessibility and user engagement through gamification.</p>
+          <button>Figma</button><button>Principle</button><button>React Native</button><button>Lottie</button>
+        </div>
+
+        <div class="a">
+          <img src="https://thumbs.dreamstime.com/b/asian-woman-using-futuristic-interface-dashboard-asian-woman-using-futuristic-interface-dashboard-ai-generated-315258804.jpg">
+          <h4>Dashboard Interface</h4>
+          <p>Clean and functional dashboard design for data analytics platform with complex information architecture and real-time data visualization.</p>
+          <button>Vue.js</button><button>D3.js</button><button>SCSS</button><button>Chart.js</button>
+        </div>
+
+        <div class="a">
+          <img src="https://d1v1e13ebw3o15.cloudfront.net/data/80109/pool_and_spa_master/..jpg">
+          <h4>Marketing Website</h4>
+          <p>Modern marketing website with interactive animations and optimized conversion funnels. Built for maximum performance and SEO.</p>
+          <button>Next.js</button><button>Framer Motion</button><button>Tailwind</button><button>Vercel</button>
+        </div>
+
+        <div class="a">
+          <img src="https://cdn.dribbble.com/users/6175319/screenshots/14416250/a_4x.png">
+          <h4>Creative Portfolio</h4>
+          <p>Artistic portfolio website featuring immersive galleries, smooth transitions, and creative storytelling for a digital artist.</p>
+          <button>React</button><button>Three.js</button><button>GSAP</button><button>WebGL</button>
+        </div>
+      </div>
+    </div>
+    
+    
+    <div style="text-align: center; padding: 20px; background:#6366f1 ;">
+            <p>@ 2025 Personal Shape.</p>
+        </div>
+  </div>
+</body>
+
+</html>

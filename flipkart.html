@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flipkart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(212, 211, 208);
+        }
+
+        .main {
+            width: 100%;
+        }
+
+
+        .sub1 {
+            background-color: white;
+            padding: 10px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            height: 40px;
+            width: 100px;
+        }
+
+        input[type="search"] {
+            height: 50px;
+            width: 700px;
+            border-radius: 10px;
+            border: none;
+            background-color: rgb(234, 236, 244);
+            padding-left: 10px;
+            font-size: 16px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+        }
+
+
+        .sub2 {
+            background-color: white;
+            margin: 20px 10px;
+            padding: 20px 100px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        .sub2 div {
+            width: 90px;
+        }
+
+        .sub2 img {
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+            margin-bottom: 5px;
+        }
+
+
+        .sub3,
+        .sub4 {
+            height: 200px;
+            margin: 10px;
+            background-color: white;
+        }
+
+        .sub3 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .sub4 {
+            background-image: url('/sale.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+
+        .sub5 {
+            display: flex;
+            gap: 10px;
+            margin: 10px;
+        }
+
+        .sub51 {
+            background-color: white;
+            width: 85%;
+            padding: 20px;
+        }
+
+        .sub51 h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .cardss {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .cardss div {
+            text-align: center;
+        }
+
+        .cardss img {
+            height: 100px;
+            width: 100px;
+            object-fit: contain;
+        }
+
+        .sub52 {
+            width: 15%;
+            background-color: white;
+        }
+
+        .sub52 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+
+        .sub6,
+        .sub8 {
+            height: 250px;
+            display: flex;
+            gap: 20px;
+            margin: 10px;
+            background-color: white;
+            justify-content: space-between;
+        }
+
+        .sub6 img,
+        .sub8 img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+
+        .sub7 {
+            background-color: white;
+            margin: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .sub7 h1 {
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .cards div {
+            text-align: center;
+        }
+
+        .cards img {
+            height: 100px;
+            width: 100px;
+            object-fit: contain;
+        }
+
+
+
+
+        .icon {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            height: 50px;
+            width: 50px;
+            background-color: rgb(68, 63, 221);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .icon i {
+            font-size: 24px;
+
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+
+        <div class="icon">
+            <i class="fa-regular fa-message"></i>
+        </div>
+
+
+        <div class="sub1">
+            <img class="logo" src="https://latestlogo.com/wp-content/uploads/2023/12/flipkart-explore-plus.png"
+                alt="Flipkart Logo">
+            <input type="search" placeholder="Search for products, brands and more">
+            <nav>
+                <ul>
+                    <li><i class="fa-solid fa-user"></i><a href="login.html">Login</a></li>
+                    <li><i class="fa-solid fa-cart-shopping"></i><a href="cart">Cart</a></li>
+                    <li><i class="fa-solid fa-shop"></i><a href="seller">Become a Seller</a></li>
+                    <li><i class="fa-solid fa-ellipsis-vertical"></i></li>
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="sub2">
+            <div><img src="https://cdn3.desidime.com/topics/photos/1877298/small/sGq0kZ7f_400x400.jpg" alt="">
+                <p>Minutes</p>
+            </div>
+            <div><img
+                    src="https://st.depositphotos.com/1026166/1699/v/950/depositphotos_16992081-stock-illustration-tablet-and-smartphone.jpg"
+                    alt="">
+                <p>Mobiles</p>
+            </div>
+            <div><img src="https://okdiario.com/look/img/2017/03/28/hm-unisex.jpg" alt="">
+                <p>Fashion</p>
+            </div>
+            <div><img src="https://c8.alamy.com/comp/FY8H01/laptop-and-headphones-isolated-on-white-FY8H01.jpg" alt="">
+                <p>Electronics</p>
+            </div>
+            <div><img
+                    src="https://rukminim1.flixcart.com/image/416/416/l4hcx3k0/sofa-set/u/9/6/green-velvet-3-1-1-porneo-green-flipkart-perfect-homes-green-original-imagfd9rguhhzzpm.jpeg?q=70"
+                    alt="">
+                <p>Furniture</p>
+            </div>
+            <div><img
+                    src="https://e7.pngegg.com/pngimages/991/756/png-clipart-gray-flat-screen-tv-illustration-home-appliance-ac-power-plugs-and-sockets-remote-control-home-automation-combination-appliances-other-electronics.png"
+                    alt="">
+                <p>Appliances</p>
+            </div>
+            <div><img src="https://content.skyscnr.com/m/41a416a107b6c0cf/original/plane-ticket-booking-keyboard.jpg"
+                    alt="">
+                <p>Flights</p>
+            </div>
+            <div><img src="https://th.bing.com/th/id/OIP.uZ_A1vPpLu049vP53GtXnQHaHa" alt="">
+                <p>Beauty</p>
+            </div>
+            <div><img src="https://i.pinimg.com/originals/33/fe/86/33fe8689149934ea6d63f6f879955b8a.png" alt="">
+                <p>Grocery</p>
+            </div>
+        </div>
+
+
+        <div class="sub3">
+            <img src="\sales.png" alt="Sales Banner">
+        </div>
+
+        <div class="sub4"></div>
+
+
+        <div class="sub5">
+            <div class="sub51">
+                <h2>Top Deals</h2>
+                <div class="cardss">
+                    <div><img src="https://th.bing.com/th/id/OIP.cm-AXut_hdICPdn4dCCALAHaHC">
+                        <p>Fans & Geysers<br><b>From ₹999</b></p>
+                    </div>
+                    <div><img
+                            src="https://www.electrolux.in/globalassets/electrolux-india/kitchen/refrigerators/eqe6879a-b/eqe6879a-b-fr-cl-1500x1500.png">
+                        <p>Home Essentials<br><b>Shop Now!</b></p>
+                    </div>
+                    <div><img
+                            src="https://www.projectorreviews.com/wp-content/uploads/2017/06/BenQ_HT9050_LED_projector_top-front-e1498791944341.jpg">
+                        <p>Projectors<br><b>From ₹6999</b></p>
+                    </div>
+                    <div><img src="https://images-na.ssl-images-amazon.com/images/I/512N8JVzRBL.jpg">
+                        <p>Monitors<br><b>From ₹6599</b></p>
+                    </div>
+                    <div><img src="https://tse2.mm.bing.net/th/id/OIP.rNxkdzB6EsyKwx3tG_OZvAHaHa">
+                        <p>Speakers<br><b>From ₹499</b></p>
+                    </div>
+                </div>
+            </div>
+            <div class="sub52">
+                <img src="\image.png" alt="Ad Image">
+            </div>
+        </div>
+
+
+        <div class="sub6">
+            <img src="\1.png" alt="Promo 1">
+            <img src="\2.png" alt="Promo 2">
+            <img src="\3.png" alt="Promo 3">
+        </div>
+
+
+        <div class="sub7">
+            <h1>Top Products For You</h1>
+            <div class="cards">
+                <div><img
+                        src="https://spy.com/wp-content/uploads/2022/08/120353_127_A_Adrenaline_GTS_22-e1661732377739.jpg">
+                    <p>PUMA, ADIDA...<br><b>Min. 65% off</b></p>
+                </div>
+                <div><img src="https://tse1.mm.bing.net/th/id/OIP.sHxmHu2iGm-vgY3McstjBAAAAA">
+                    <p>Geared Cycles<br><b>Up to 70% Off</b></p>
+                </div>
+                <div><img
+                        src="https://cdn.shopify.com/s/files/1/0088/7986/5907/products/Mirada-32cm-Sitting-Elephant-Soft-Toy-Grey-Soft-Toy-Mirada-Toycra-2_700x700.jpg">
+                    <p>Soft Toys<br><b>Up to 70% Off</b></p>
+                </div>
+                <div><img src="https://m.media-amazon.com/images/I/71iHkY4gVZL.jpg">
+                    <p>Best of Action<br><b>Up to 70% Off</b></p>
+                </div>
+                <div><img src="https://tse2.mm.bing.net/th/id/OIP.rEo7sJUVsMJzg-0xE6CCNwHaHa">
+                    <p>Health Supple<br><b>Up to 70% Off</b></p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="sub8">
+            <img src="\2.png" alt="Promo A">
+            <img src="\3.png" alt="Promo B">
+            <img src="\1.png" alt="Promo C">
+        </div>
+
+
+        <div style="text-align: center; padding: 20px; background: white;">
+            <p>@ 2025 Flipkart.</p>
+        </div>
+    </div>
+</body>
+
+</html>

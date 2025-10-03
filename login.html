@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<style>
+    * {
+
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+
+    }
+
+    body {
+        background-image: url('./bg.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+    }
+
+    .box {
+        padding: 100px 50px;
+        margin-left: 500px;
+        margin-top: 100px;
+        border-radius: 10px;
+        margin-bottom: 100px;
+    }
+
+    input {
+        height: 50px;
+        width: 200px;
+        border: none;
+
+    }
+
+    h1 {
+        text-align: center;
+        
+    }
+
+    label {
+        font-size: large;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding-top: 30px;
+    }
+
+    .a {
+        text-align: end;
+    }
+
+    .mybutton {
+        background-image: linear-gradient(to right, rgb(17, 17, 186), rgb(255, 192, 243), rgb(245, 229, 4));
+        
+        border: none;
+        border-radius: 20px;
+        margin-top: 15px;
+    }
+
+    .mybutton:hover {
+        background-image: linear-gradient(to right, rgb(245, 229, 4), rgb(255, 192, 243), rgb(17, 17, 186));
+        transition: ease-in 1s;
+    }
+
+    a {
+        margin: 10px 0 10px 40px;
+        text-decoration: none;
+        text-align: right;
+    }
+
+    i {
+        align-items: center;
+    }
+</style>
+
+<body>
+    <!-- <div class="login" style="background-color: white;"> -->
+    <form>
+        <div class="box" style="background-color: white;display: inline-block;height: 600px;">
+            <h1>Login</h1><br>
+            <label><i class="fa-regular fa-circle-user"></i>Username</label><br>
+            <input type="text" placeholder="Type your username" style="border-bottom: 2px solid;"><br><br>
+            <label style="border-bottom: 20px solid;" ><i class="fa-solid fa-lock"></i>Password</label><br>
+            <input type="password" placeholder="type your password"
+                style="border-bottom: 2px solid;"><br><br>
+            <a href="" style="margin-top: 20px;">fogot password?</a><br>
+            <input class="mybutton" type="button" value="LOGIN"><br>
+            <h5 style="text-align: center; margin-top: 20px;">or sign up using</h5><br>
+            <div style="margin-left: 70px;"><i class="fa-brands fa-google"></i></i><i class="fa-brands fa-twitter"></i><i
+            class="fa-brands fa-facebook"></i></div>
+            <h5 style="text-align: center; margin-top: 20px;" class="a"> have no account yet?<br></h5>
+            <h5 style="text-align: center; margin-top: 20px;margin-left: -20px;"><a href="">SIGN UP</a></h5>
+
+    </form>
+    </div>
+
+</body>
+
+</html>
